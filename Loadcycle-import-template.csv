@@ -1,0 +1,2 @@
+Duration;EndSpeed;StartTorque;EndTorque;Inertia;TorqueOff
+[s];[rpm];[Nm];[Nm];[kgm^2];[yes/no]
