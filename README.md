@@ -5,8 +5,10 @@ Python-Code zur Lastmodellierung und Antriebsauslegung aus der Bachelorarbeit
 
 ## Inhalt
 
+- `Auswertung_Igls.py` - Auswertung der IMU Daten 
+
 - `Momenten.ipynb` – berechnet den Neigungswinkelverlauf, die daraus
-  resultierenden Momente auf Last- und Motorseite und exportiert einen
+  resultierenden Kennwerte und exportiert einen
   Lastzyklus (`loadcycle_rodel.csv`) für das Siemens TIA Selection Tool
   (siehe Kap. 2.2.1 der Arbeit).
 - `loadcycle_rodel.csv` – generierter Lastzyklus für die Servoantriebsauswahl.
